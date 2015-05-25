@@ -16,3 +16,6 @@
 1. enter your Tmall/Taobao username/password and click on authorize, you will be redirected to package configuration page where Access Token & Refresh Token now contain masked value.
 
 1. click on start button besides "History Orders", "Real Time Orders", "Orders Detail" to start sync data between Tmall/Taobao and Salesforce
+
+***
+### **Email: support@svcbridge.com**

@@ -16,3 +16,7 @@ TmallForce provides automated synchronization between Tmall and Salesforce. Tmal
 * Customize & Extend through Salesforce Custom Setting & Apex Code
 
 * Customization Service to support complex Salesforce implementation with Triggers, Validation Rules, Workflows & Custom Fields
+
+[Installation](https://github.com/zzc000/TmallForce/wiki/Installation)
+[Data Mapping](https://github.com/zzc000/TmallForce/wiki/Data-Mapping)
+[Customization](https://github.com/zzc000/TmallForce/wiki/Customization)
